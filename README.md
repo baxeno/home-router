@@ -31,6 +31,7 @@ Avoid firmware backdoors, unpatched CVEs and residential proxies (sold to AI com
 
 - AlmaLinux OS 10 (EoL 2035-05-31)
 - AlmaLinux OS 9 (EoL 2032-05-31)
+- Fedora Linux 45 (EoL 2027-12-08)
 - Fedora Linux 44 (EoL 2027-05-19)
 - Fedora Linux 43 (EoL 2026-12-02)
 - Fedora Linux 42 (EoL 2026-05-13)
