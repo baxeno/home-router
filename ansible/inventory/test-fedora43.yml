@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: Apache-2.0
+---
+all:
+  children:
+    routers:
+      hosts:
+        localhost:
+          ansible_connection: local
+          ansible_python_interpreter: "{{ansible_playbook_python}}"
+
+          # Required configuration parameters
+          router_wan_interface: "enp1s0"
+          router_lan_interface: "enp7s0"
+
+          # Optional configuration parameters can be found here:
+          # soho_router/defaults/main.yml
+
+          router_hostname: "fedora43-router"
+
+          dhcp_client_pool_start: "192.168.43.50"
+          dhcp_client_pool_end: "192.168.43.250"
