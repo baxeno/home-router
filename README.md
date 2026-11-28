@@ -35,7 +35,6 @@ Avoid firmware backdoors, unpatched CVEs and residential proxies (sold to AI com
 - Fedora Linux 44 (EoL 2027-05-19)
 - Fedora Linux 43 (EoL 2026-12-02)
 - Fedora Linux 42 (EoL 2026-05-13)
-- Fedora Linux 41 (EoL 2025-11-26)
 - CentOS Stream 10 (EoL 2030-05-31)
 
 Migrate installations before OS reach End of Life (EoL), see more info below:
@@ -44,10 +43,23 @@ Migrate installations before OS reach End of Life (EoL), see more info below:
 - [Fedora Linux EoL](https://endoflife.date/fedora) / [Fedora End of Life Releases](https://docs.fedoraproject.org/en-US/releases/eol/)
 - [CentOS Stream EoL](https://endoflife.date/centos-stream)
 
-Fedora vs Enterprise Linux versions:
-
-- Fedora 34 == EPEL 9 == AlmaLinux OS 9
-- Fedora 40 == EPEL 10 == AlmaLinux OS 10 / CentOS Stream 10
+| Year | Fedora Linux | Enterprise Linux (EL)                                               | Fedora's Extra Packages for Enterprise Linux (EPEL) |
+| ---- | ------------ | ------------------------------------------------------------------- | --------------------------------------------------- |
+| 2021 | 34           | AlmaLinux OS 9, CentOS Stream 9                                     | 9                                                   |
+| 2024 | 40           | AlmaLinux OS 10, CentOS Stream 10                                   | 10                                                  |
+| 2025 | 43           |                                                                     |                                                     |
+| 2026 | 44           |                                                                     |                                                     |
+| 2026 | 45           |                                                                     |                                                     |
+| 2027 | 46           | AlmaLinux OS 11                                                     | 11 (Guesstimate)                                    |
+| 2030 | 52           | AlmaLinux OS 12                                                     | 12 (Guesstimate)                                    |
+| 2033 | 58           | AlmaLinux OS 13                                                     | 13 (Guesstimate)                                    |
+| 2036 | 64           | AlmaLinux OS 14                                                     | 14 (Guesstimate)                                    |
+| 2039 | 70           | AlmaLinux OS 15                                                     | 15 (Guesstimate)                                    |
+| 2042 | 76           | AlmaLinux OS 16                                                     | 16 (Guesstimate)                                    |
+| 2045 | 82           | AlmaLinux OS 17                                                     | 17 (Guesstimate)                                    |
+| 2048 | 88           | AlmaLinux OS 18                                                     | 18 (Guesstimate)                                    |
+| 2051 | 94           | AlmaLinux OS 19                                                     | 19 (Guesstimate)                                    |
+| 2054 | 100          | AlmaLinux OS 20                                                     | 20 (Guesstimate)                                    |
 
 ## Install
 
