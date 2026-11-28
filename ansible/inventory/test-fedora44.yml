@@ -16,3 +16,6 @@ all:
           # soho_router/defaults/main.yml
 
           router_hostname: "fedora44-router"
+
+          dhcp_client_pool_start: "192.168.44.50"
+          dhcp_client_pool_end: "192.168.44.250"
