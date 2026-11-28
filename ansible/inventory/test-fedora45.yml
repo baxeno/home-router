@@ -15,4 +15,4 @@ all:
           # Optional configuration parameters can be found here:
           # soho_router/defaults/main.yml
 
-          router_hostname: "fedora44-router"
+          router_hostname: "fedora45-router"
