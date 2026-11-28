@@ -11,9 +11,9 @@
     dhcp_router_ip: "{{ router_lan_network | ansible.utils.ipaddr('address') }}"
 
 # -----------------------------------------------------------------------------
-# Check configuration parameters
+# Show configuration parameters
 # -----------------------------------------------------------------------------
-- name: Check configuration parameters
+- name: Show configuration parameters
   ansible.builtin.debug:
     msg:
       - "router_hostname: {{ router_hostname }}"
