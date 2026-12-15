@@ -21,9 +21,9 @@ all:
 
           router_lan_network: "192.168.82.82/24"
 
-          # DNS4EU For Public - Protective Resolution
-          dhcp_primary_dns: "86.54.11.1"
-          dhcp_secondary_dns: "86.54.11.201"
+          # DNS4EU For Public - Unfiltered resolution
+          dhcp_primary_dns: "86.54.11.100"
+          dhcp_secondary_dns: "86.54.11.200"
 
           dhcp_client_pool_start: "192.168.82.100"
           dhcp_client_pool_end: "192.168.82.199"
