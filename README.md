@@ -19,6 +19,7 @@ Avoid firmware backdoors, unpatched CVEs and residential proxies (sold to AI com
   - IPv4 router
   - DHCPv4 server
   - Firewall
+  - NTS/NTP: Secure time synchronization
 - Maintenance features
   - Automatically system update and reboot if needed
 - Management features
