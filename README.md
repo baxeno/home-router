@@ -147,6 +147,10 @@ This result in them being compromised and used in large botnets and/or as AI scr
 
 **Examples:**
 
+- December 2026 [OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html)
+  - Root RCE in OpenWrt router's web interface.
+- September 2026 [Attackers Hijack MikroTik Routers Through Internet-Exposed SSH Without Authentication](https://thehackernews.com/2026/09/attackers-hijack-mikrotik-routers.html)
+  - MicroTik routers.
 - August 2026 [Chinese Routers Sold Worldwide Contain Backdoors](https://www.darkreading.com/vulnerabilities-threats/chinese-routers-sold-worldwide-backdoors)
 - August 2026 [Security researchers find surveillance implants in Chinese-made routers sold worldwide — three different backdoor-like implants hidden in firmware](https://www.tomshardware.com/tech-industry/cyber-security/security-researchers-find-surveillance-implants-in-chinese-made-routers-sold-worldwide-three-different-backdoor-like-implants-hidden-in-firmware)
   - Shenzhen Zhibotong Electronics (ZBT) routers sold around the world as white-label products
